@@ -19,14 +19,14 @@
     "idb": "8.0.4"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.0",
-    "@types/node": "26.6.6",
-    "oxfmt": "0.77.0",
-    "oxlint": "1.92.0",
-    "typescript": "7.0.2",
-    "vite": "8.3.6",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
     "vite-plugin-pwa": "2.0.0",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "repository": {
     "type": "git",
